@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Valentine 💖</title>
+
+  <!-- 💄 CSS -->
+  <style>
+    body {
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0;
+    }
+
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      width: 350px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .gif {
+      width: 200px;
+      border-radius: 15px;
+      margin: 15px 0;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      margin: 5px;
+      transition: 0.3s;
+    }
+
+    #yesBtn {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    #yesBtn:hover {
+      background: #ff1f4a;
+    }
+
+    #noBtn {
+      background: #ccc;
+      position: relative;
+    }
+
+    #message {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #ff4d6d;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Hey boo 💕</h1>
+
+    <p class="subtitle">
+      ⚠️ Warning: This website is too cute for you 😘
+    </p>
+
+    <img 
+      src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" 
+      class="gif"
+      alt="Cute gif"
+    >
+
+    <h2>Are u an alien? 💝</h2>
+
+    <div class="buttons">
+      <button id="yesBtn">YES 😍</button>
+      <button id="noBtn">NO 🙄</button>
+    </div>
+
+    <p id="message"></p>
+
+  </div>
+
+  <!-- ⚙️ JavaScript -->
+  <script>
+
+    const yesBtn = document.getElementById("yesBtn");
+    const noBtn = document.getElementById("noBtn");
+    const message = document.getElementById("message");
+
+    yesBtn.addEventListener("click", () => {
+      message.innerText = "YAYYY!! 😍💖 Now, I am goona be a millionaire reporting you to the NASA!!!";
+    });
+
+    noBtn.addEventListener("mouseover", () => {
+
+      const x = Math.random() * 200 - 100;
+      const y = Math.random() * 200 - 100;
+
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+
+    });
+
+    noBtn.addEventListener("click", () => {
+      message.innerText = "Nice try 😏 You can’t say no!";
+    });
+
+  </script>
+
+</body>
+</html>
+
